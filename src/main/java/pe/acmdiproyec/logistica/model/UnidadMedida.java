@@ -12,43 +12,4 @@ public class UnidadMedida {
     private String abreviatura;
     private boolean activo;
 
-    public Long getIdUnidadMedida() {
-        return idUnidadMedida;
-    }
-
-    public void setIdUnidadMedida(Long idUnidadMedida) {
-        this.idUnidadMedida = idUnidadMedida;
-    }
-
-    public String getCodigo() {
-        return codigo;
-    }
-
-    public void setCodigo(String codigo) {
-        this.codigo = codigo;
-    }
-
-    public String getNombre() {
-        return nombre;
-    }
-
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
-
-    public String getAbreviatura() {
-        return abreviatura;
-    }
-
-    public void setAbreviatura(String abreviatura) {
-        this.abreviatura = abreviatura;
-    }
-
-    public boolean isActivo() {
-        return activo;
-    }
-
-    public void setActivo(boolean activo) {
-        this.activo = activo;
-    }
 }
