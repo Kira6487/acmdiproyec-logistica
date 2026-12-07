@@ -3,6 +3,8 @@ package pe.acmdiproyec.logistica.dto;
 import java.util.ArrayList;
 import java.util.List;
 
+import lombok.Getter;
+import lombok.Setter;
 import pe.acmdiproyec.logistica.model.Inventario;
 import pe.acmdiproyec.logistica.model.Movimiento;
 
@@ -13,6 +15,9 @@ import pe.acmdiproyec.logistica.model.Movimiento;
  * productos, inventario y movimientos. Ningun campo es un dato simulado: si un
  * indicador no puede obtenerse con las operaciones existentes, no se muestra.
  */
+
+@Getter 
+@Setter 
 public class PanelDto {
 
     /** Productos con estado activo. */
@@ -33,48 +38,8 @@ public class PanelDto {
     /** Ultimos movimientos registrados, del mas reciente al mas antiguo. */
     private List<Movimiento> ultimosMovimientos = new ArrayList<>();
 
-    public long getProductosActivos() {
-        return productosActivos;
-    }
-
-    public void setProductosActivos(long productosActivos) {
-        this.productosActivos = productosActivos;
-    }
-
-    public long getMovimientosHoy() {
-        return movimientosHoy;
-    }
-
-    public void setMovimientosHoy(long movimientosHoy) {
-        this.movimientosHoy = movimientosHoy;
-    }
-
-    public long getAlertasStock() {
-        return alertasStock;
-    }
-
-    public void setAlertasStock(long alertasStock) {
-        this.alertasStock = alertasStock;
-    }
-
-    public long getAnulacionesSieteDias() {
-        return anulacionesSieteDias;
-    }
-
-    public void setAnulacionesSieteDias(long anulacionesSieteDias) {
-        this.anulacionesSieteDias = anulacionesSieteDias;
-    }
-
-    public List<Inventario> getProductosPorReponer() {
-        return productosPorReponer;
-    }
-
     public void setProductosPorReponer(List<Inventario> productosPorReponer) {
         this.productosPorReponer = productosPorReponer == null ? new ArrayList<>() : productosPorReponer;
-    }
-
-    public List<Movimiento> getUltimosMovimientos() {
-        return ultimosMovimientos;
     }
 
     public void setUltimosMovimientos(List<Movimiento> ultimosMovimientos) {

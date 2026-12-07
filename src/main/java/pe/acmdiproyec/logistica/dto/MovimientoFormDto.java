@@ -6,6 +6,8 @@ import java.util.List;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
+import lombok.Getter;
+import lombok.Setter;
 
 /**
  * Formulario de registro de un movimiento de inventario.
@@ -14,6 +16,9 @@ import jakarta.validation.constraints.Size;
  * se deriva del motivo seleccionado, de modo que la clave foranea compuesta
  * {@code (id_motivo_movimiento, tipo)} siempre es coherente.
  */
+
+@Setter 
+@Getter 
 public class MovimientoFormDto {
 
     @NotNull(message = "El motivo del movimiento es obligatorio.")
@@ -24,26 +29,6 @@ public class MovimientoFormDto {
 
     @Valid
     private List<MovimientoDetalleFormDto> lineas = new ArrayList<>();
-
-    public Long getIdMotivoMovimiento() {
-        return idMotivoMovimiento;
-    }
-
-    public void setIdMotivoMovimiento(Long idMotivoMovimiento) {
-        this.idMotivoMovimiento = idMotivoMovimiento;
-    }
-
-    public String getObservacion() {
-        return observacion;
-    }
-
-    public void setObservacion(String observacion) {
-        this.observacion = observacion;
-    }
-
-    public List<MovimientoDetalleFormDto> getLineas() {
-        return lineas;
-    }
 
     public void setLineas(List<MovimientoDetalleFormDto> lineas) {
         this.lineas = lineas == null ? new ArrayList<>() : lineas;

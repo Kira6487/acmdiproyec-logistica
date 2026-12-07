@@ -2,6 +2,8 @@ package pe.acmdiproyec.logistica.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
+import lombok.Getter;
+import lombok.Setter;
 
 /**
  * Formulario de anulacion de un movimiento de inventario.
@@ -12,17 +14,13 @@ import jakarta.validation.constraints.Size;
  * {@code ANULADO}. La longitud se ajusta a la columna
  * {@code motivo_anulacion varchar(500)}.
  */
+
+@Setter 
+@Getter 
 public class AnulacionMovimientoFormDto {
 
     @NotBlank(message = "El motivo de la anulacion es obligatorio.")
     @Size(max = 500, message = "El motivo de la anulacion no puede superar 500 caracteres.")
     private String motivoAnulacion;
 
-    public String getMotivoAnulacion() {
-        return motivoAnulacion;
-    }
-
-    public void setMotivoAnulacion(String motivoAnulacion) {
-        this.motivoAnulacion = motivoAnulacion;
-    }
 }

@@ -1,23 +1,13 @@
 package pe.acmdiproyec.logistica.dto;
 
+import lombok.Getter;
+import lombok.Setter;
+
+@Setter 
+@Getter 
 public class LoginDto {
 
     private String correo;
     private String password;
 
-    public String getCorreo() {
-        return correo;
-    }
-
-    public void setCorreo(String correo) {
-        this.correo = correo;
-    }
-
-    public String getPassword() {
-        return password;
-    }
-
-    public void setPassword(String password) {
-        this.password = password;
-    }
 }

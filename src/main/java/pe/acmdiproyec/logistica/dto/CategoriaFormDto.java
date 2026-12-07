@@ -2,6 +2,8 @@ package pe.acmdiproyec.logistica.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
+import lombok.Getter;
+import lombok.Setter;
 
 /**
  * Formulario de alta y edicion de categorias. Las restricciones reflejan las
@@ -9,6 +11,9 @@ import jakarta.validation.constraints.Size;
  * unique}, {@code nombre varchar(100) not null unique} y
  * {@code descripcion varchar(250)}.
  */
+
+@Setter 
+@Getter 
 public class CategoriaFormDto {
 
     private Long idCategoria;
@@ -25,44 +30,4 @@ public class CategoriaFormDto {
     private String descripcion;
 
     private boolean activo = true;
-
-    public Long getIdCategoria() {
-        return idCategoria;
-    }
-
-    public void setIdCategoria(Long idCategoria) {
-        this.idCategoria = idCategoria;
-    }
-
-    public String getCodigo() {
-        return codigo;
-    }
-
-    public void setCodigo(String codigo) {
-        this.codigo = codigo;
-    }
-
-    public String getNombre() {
-        return nombre;
-    }
-
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
-
-    public String getDescripcion() {
-        return descripcion;
-    }
-
-    public void setDescripcion(String descripcion) {
-        this.descripcion = descripcion;
-    }
-
-    public boolean isActivo() {
-        return activo;
-    }
-
-    public void setActivo(boolean activo) {
-        this.activo = activo;
-    }
 }

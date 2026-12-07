@@ -2,6 +2,8 @@ package pe.acmdiproyec.logistica.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
+import lombok.Getter;
+import lombok.Setter;
 
 /**
  * Formulario de alta y edicion de unidades de medida. Las restricciones
@@ -9,6 +11,9 @@ import jakarta.validation.constraints.Size;
  * {@code codigo varchar(20) not null unique}, {@code nombre varchar(100) not
  * null unique} y {@code abreviatura varchar(20) not null unique}.
  */
+
+@Getter 
+@Setter 
 public class UnidadMedidaFormDto {
 
     private Long idUnidadMedida;
@@ -26,44 +31,4 @@ public class UnidadMedidaFormDto {
     private String abreviatura;
 
     private boolean activo = true;
-
-    public Long getIdUnidadMedida() {
-        return idUnidadMedida;
-    }
-
-    public void setIdUnidadMedida(Long idUnidadMedida) {
-        this.idUnidadMedida = idUnidadMedida;
-    }
-
-    public String getCodigo() {
-        return codigo;
-    }
-
-    public void setCodigo(String codigo) {
-        this.codigo = codigo;
-    }
-
-    public String getNombre() {
-        return nombre;
-    }
-
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
-
-    public String getAbreviatura() {
-        return abreviatura;
-    }
-
-    public void setAbreviatura(String abreviatura) {
-        this.abreviatura = abreviatura;
-    }
-
-    public boolean isActivo() {
-        return activo;
-    }
-
-    public void setActivo(boolean activo) {
-        this.activo = activo;
-    }
 }

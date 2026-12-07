@@ -1,7 +1,10 @@
 package pe.acmdiproyec.logistica.dto;
 
+import jakarta.annotation.Generated;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
+import lombok.Getter;
+import lombok.Setter;
 
 /**
  * Formulario de alta y edicion de motivos de movimiento. Las restricciones
@@ -14,6 +17,9 @@ import jakarta.validation.constraints.Size;
  * ({@code ENTRADA} o {@code SALIDA}); la validacion de pertenencia al enum la
  * realiza el servicio.
  */
+
+@Setter 
+@Getter 
 public class MotivoMovimientoFormDto {
 
     private Long idMotivoMovimiento;
@@ -33,52 +39,5 @@ public class MotivoMovimientoFormDto {
     private String descripcion;
 
     private boolean activo = true;
-
-    public Long getIdMotivoMovimiento() {
-        return idMotivoMovimiento;
-    }
-
-    public void setIdMotivoMovimiento(Long idMotivoMovimiento) {
-        this.idMotivoMovimiento = idMotivoMovimiento;
-    }
-
-    public String getCodigo() {
-        return codigo;
-    }
-
-    public void setCodigo(String codigo) {
-        this.codigo = codigo;
-    }
-
-    public String getNombre() {
-        return nombre;
-    }
-
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
-
-    public String getTipo() {
-        return tipo;
-    }
-
-    public void setTipo(String tipo) {
-        this.tipo = tipo;
-    }
-
-    public String getDescripcion() {
-        return descripcion;
-    }
-
-    public void setDescripcion(String descripcion) {
-        this.descripcion = descripcion;
-    }
-
-    public boolean isActivo() {
-        return activo;
-    }
-
-    public void setActivo(boolean activo) {
-        this.activo = activo;
-    }
+    
 }
